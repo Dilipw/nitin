@@ -194,7 +194,7 @@ function Hero({ t, dark }) {
             <motion.div initial={{ opacity:0, x:-30 }} animate={{ opacity:1, x:0 }} transition={{ duration:0.6 }}
               style={{ display:"inline-flex", alignItems:"center", gap:"0.5rem", border:`1px solid ${t.border}`, borderLeft:`3px solid ${t.saffron}`, background:t.card, borderRadius:4, padding:"0.4rem 1rem", marginBottom:"1.75rem", fontSize:"0.76rem", letterSpacing:"0.08em", textTransform:"uppercase", color:t.muted, fontFamily:"'Rajdhani',sans-serif" }}>
               <span style={{ width:6, height:6, borderRadius:"50%", background:"#4ade80", animation:"glow 2s ease-in-out infinite" }}/>
-              Open to Opportunities · Parbhani, MH
+              Open to Opportunities · REMOTE · ON-SITE · INDIA
             </motion.div>
 
             <motion.h1 initial={{ opacity:0, y:40 }} animate={{ opacity:1, y:0 }} transition={{ duration:0.8, delay:0.1 }}
